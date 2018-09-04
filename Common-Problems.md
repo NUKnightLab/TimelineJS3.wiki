@@ -16,7 +16,7 @@
 
 ## Common Timeline issues
 
-### ERROR: Unable to read your Google Spreadsheet
+### ERROR: Unable to read your Google Spreadsheet. Make sure you have published it to the web. Timeline configuration has no events.
 
 Timeline cannot access your spreadsheet.
 
