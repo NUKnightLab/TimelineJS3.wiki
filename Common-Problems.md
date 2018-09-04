@@ -6,7 +6,7 @@
 
 **How do I ask for help about TimelineJS3?**
 
-**Before** opening a support ticket, please read through this page. Most of the questions we get are covered here. If you are unable to solve the problem:
+**Before** opening a support ticket, please read through this page. Most of the questions we get are covered here. If you are still unable to solve the problem:
 
  * Submit a request here: https://knightlab.zendesk.com/hc/en-us/requests/new
  * Please include the URL to your spreadsheet from your browser's address bar
