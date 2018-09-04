@@ -31,3 +31,5 @@ Timeline cannot access your spreadsheet.
 Timeline cannot find any events in your spreadsheet.
 
 This is most commonly caused by blank rows in your spreadsheet. Timeline will stop looking for new data once it hits a blank row. A blank row, for example, at row 2 just below the header row will appear to Timeline as a spreadsheet with no events. Similarly, if row 2 is a title row and row 3 is blank, none of the subsequent events will be processed by Timeline.
+
+**Pro Tip:** Advanced users might take advantage of a blank row by using this as a mechanism for including notes or rows not yet ready to publish. Such metadata can be separated from the published data with a blank row. Obviously use this trick with caution -- we do not recommend including **any** sensitive data in your spreadsheet; although hidden from Timeline, below-blank-row data is still publicly accessible. 
