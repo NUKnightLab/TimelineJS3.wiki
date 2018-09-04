@@ -30,4 +30,4 @@ Timeline cannot access your spreadsheet.
 
 Timeline cannot find any events in your spreadsheet.
 
-This is most commonly caused by blank rows in your spreadsheet. Timeline will stop looking for new data once it hits a blank row. A blank row, for example, at row 2 just below a title row will appear to Timeline as a spreadsheet with no events.
+This is most commonly caused by blank rows in your spreadsheet. Timeline will stop looking for new data once it hits a blank row. A blank row, for example, at row 2 just below the header row will appear to Timeline as a spreadsheet with no events. Similarly, if row 2 is a title row and row 3 is blank, none of the subsequent events will be processed by Timeline.
