@@ -18,8 +18,6 @@
 
 ### ERROR: Unable to read your Google Spreadsheet
 
-**When I click "Preview" all I see is a loading spinner with a message that reads: "ERROR: Unable to read your Google Spreadsheet. Make sure you have it published to the web. Timeline configuration has no events."**
-
 Timeline cannot access your spreadsheet.
 
  * Be sure you have followed Step 2 in the Timeline creator: From your spreadsheet, go to _File > Publish to the web_ and publish the entire spreadsheet. If published, there will be a purplish/blueish button-looking "Published" indicator in this dialog.
@@ -27,3 +25,9 @@ Timeline cannot access your spreadsheet.
  * If Timeline is still unable to access your spreadsheet, something else is blocking access. Most commonly, for GSuite or other corporate or organization accounts, this is a case of administrative access controls. If you have an organizational account, please take this issue to your account administrator.
 
  * If you have tried the above and the problem persists, please send both spreadsheet links to KnightLab support (see Asking for Help above)
+
+### ERROR: No data entries found. Timeline configuration has no events.
+
+Timeline cannot find any events in your spreadsheet.
+
+This is most commonly caused by blank rows in your spreadsheet. Timeline will stop looking for new data once it hits a blank row. A blank row, for example, at row 2 just below a header row will appear to Timeline as a spreadsheet with no events.
