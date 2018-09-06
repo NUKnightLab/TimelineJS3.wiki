@@ -33,3 +33,22 @@ Timeline cannot find any events in your spreadsheet.
 This is most commonly caused by blank rows in your spreadsheet. Timeline will stop looking for new data once it hits a blank row. A blank row, for example, at row 2 just below the header row will appear to Timeline as a spreadsheet with no events. Similarly, if row 2 is a title row and row 3 is blank, none of the subsequent events will be processed by Timeline.
 
 **Pro Tip:** Advanced users might take advantage of a blank row by using this as a mechanism for including notes or rows not yet ready to publish. Such metadata can be separated from the published data with a blank row. Obviously use this trick with caution -- we do not recommend including **any** sensitive data in your spreadsheet; although hidden from Timeline, below-blank-row data is still publicly accessible. 
+
+### ERROR: Timeline configuration has no events.
+
+If there is more to the error message, it is likely one of this issues above. If, however, this is the entire error message:
+
+ * **Era rows only?** Your Timeline must have actual events in it. If all of your rows are labeled as era rows, then you have no events.
+
+
+### Image file won't display (for jpg, gif, png or jpeg image files)
+
+Keep in mind: Timeline must be able to access your image via the internet. Furthermore, it must have permission to display it. These are actually different issues that manifest only slightly different symptoms. There Let's take each in turn.
+
+#### Image must be internet accessible
+
+This is the most common problem with images not displaying. The URL that you paste into the media field must be a **direct** link to the image. Here's a trick: copy and paste that URL directly into your browser's address bar. Is there a redirect that happens? Then it is not a direct link. Is the thing that loads **only** the image, or is the image inside of a viewer page? If it is not just the image, then this is not a direct link. Please paste a direct link into the media file. If the problem persists, please be sure to send us **both** spreadsheet links (see _Asking for help_ above) when opening a request.
+
+#### Timeline must have permission to access your image
+
+This is a bit trickier to suss out as it involves understanding "cross domain" issues on the internet. If you are able to open your image link directly in the browser and believe you have pasted a direct link to the image in your media field, it is possible that Timeline cannot load the image due to cross domain (CORS) permission issues. Please open a ticket and send both spreadsheet links (see _Asking for help_ above) so we can take a look.
