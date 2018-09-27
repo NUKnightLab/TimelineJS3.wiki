@@ -52,3 +52,9 @@ This is the most common problem with images not displaying. The URL that you pas
 #### Timeline must have permission to access your image
 
 This is a bit trickier to suss out as it involves understanding "cross domain" issues on the internet. If you are able to open your image link directly in the browser and believe you have pasted a direct link to the image in your media field, it is possible that Timeline cannot load the image due to cross domain (CORS) permission issues. Please open a ticket and send both spreadsheet links (see _Asking for help_ above) so we can take a look.
+
+### How can I run Timeline locally instead of on the web?
+
+There is not direct support for running Timeline locally. TimelineJS is a web application, so to make this work you would need to run a localized web hosting environment, host the Timeline resources from there, and point your embed to the local resources.
+
+Note that since Google Spreadsheets are necessarily web based, a full localization would require embedding the Timeline via Javascript and providing the data in JSON format rather than with a spreadsheet. Information about doing this is in the docs here: https://timeline.knightlab.com/docs/json-format.html
