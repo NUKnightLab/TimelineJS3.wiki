@@ -58,3 +58,7 @@ This is a bit trickier to suss out as it involves understanding "cross domain" i
 There is not direct support for running Timeline locally. TimelineJS is a web application, so to make this work you would need to run a localized web hosting environment, host the Timeline resources from there, and point your embed to the local resources.
 
 Note that since Google Spreadsheets are necessarily web based, a full localization would require embedding the Timeline via Javascript and providing the data in JSON format rather than with a spreadsheet. Information about doing this is in the docs here: https://timeline.knightlab.com/docs/json-format.html
+
+### Events are missing from my Timeline
+
+If your Timeline appears to be working in general (no errors are showing) but one or more event slides are missing from the Timeline: The most common cause of this is one or more blank rows in the spreadsheet. Timeline will stop reading events when it gets to a blank row. Check to be sure there are no blank rows either before your data rows or between data rows.
